@@ -1,0 +1,2 @@
+[functions.folio-register]
+verify_jwt = false

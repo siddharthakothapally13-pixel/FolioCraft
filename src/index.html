@@ -1,0 +1,20 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>FolioCraft — Portfolio templates</title><link rel="stylesheet" href="style.css"><link rel="stylesheet" href="folio.css"><link rel="stylesheet" href="effects.css"></head><body>
+<header><div class="shell nav"><a class="logo" href="#templates"><svg viewBox="0 0 36 36" width="36" height="36" fill="#305afa"><path d="M2 10 18 2l16 8-16 8zM2 15l4-2 12 6 12-6 4 2-16 9zM2 21l4-2 12 7 12-7 4 2-16 10z"/></svg>FolioCraft</a><nav><a href="#templates">Templates</a><a id="localLink" href="#portfolios">Device drafts</a><a href="#saved">Saved<span id="count"></span></a><a id="adminLink" href="#dashboard" hidden>My portfolios</a></nav><button type="button" class="authLink" id="authLink" aria-haspopup="dialog" aria-controls="accessPanel">Sign in / Join</button><button class="primary" id="new"><i data-icon="plus"></i>New portfolio</button></div></header>
+<main class="shell" id="gallery">
+<section class="intro"><div><h1></h1><p id="subtitle"></p></div>
+<svg class="stack" viewBox="0 0 420 170" fill="none" aria-hidden="true">
+<defs><pattern id="dots" width="13" height="13" patternUnits="userSpaceOnUse"><circle cx="5" cy="5" r="1" fill="#b2bfee"/></pattern><radialGradient id="fade"><stop offset=".32" stop-color="white"/><stop offset="1" stop-color="black"/></radialGradient><mask id="mask"><ellipse fill="url(#fade)" cx="215" cy="85" rx="218" ry="92"/></mask><linearGradient id="pane" x1="0" x2=".8" y1="0" y2="1"><stop stop-color="#7591ff"/><stop offset="1" stop-color="#2045ed"/></linearGradient></defs>
+<rect width="420" height="170" fill="url(#dots)" mask="url(#mask)"/>
+<g stroke="#5070fa" stroke-width="1.25" stroke-linejoin="round"><path d="m135 108 94-48 99 45-94 49z" fill="#f2f5ff"/><path d="m135 92 94-48 99 45-94 49z" fill="#bdccff"/><path d="m135 74 94-48 99 45-94 49z" fill="url(#pane)"/>
+<path d="m135 74 99 46 94-49v5l-94 49-99-46Z" fill="#153dd8"/>
+<path d="m135 74 94-48 99 45-94 49z" stroke="#254ff3"/>
+<path d="M135 74v34m193-37v34m-94 15v34M96 94l267-136M100 58l264 122" stroke-dasharray="3 4" opacity=".48"/>
+<g fill="white"><rect x="131" y="70" width="8" height="8"/><rect x="225" y="22" width="8" height="8"/><rect x="324" y="67" width="8" height="8"/><rect x="230" y="116" width="8" height="8"/></g></g>
+<path fill="white" d="m199 77 40-21 26 12-8 4-17-8-8 4 14 7-8 4-14-7-16 9Z"/>
+<path d="M304 98l12 38 6-14 15-5z" fill="#111a39" stroke="#fff" stroke-width="2" stroke-linejoin="round"/></svg>
+</section>
+<div id="toolbar"><div id="tags"></div><label class="search"><i data-icon="search"></i><input type="search" placeholder="Search templates" aria-label="Search templates"></label></div>
+<div id="cards"></div></main>
+<main id="admin" class="shell" hidden></main><div id="workspace" hidden></div><div id="toast" role="status" hidden></div>
+<dialog id="dialog"><h2 id="question"></h2><p id="explain"></p><div class="row"><button id="cancel">Cancel</button><button class="primary" id="confirm">Continue</button></div></dialog>
+<script src="/qr.js"></script><script src="/common.js"></script><script src="/app.js"></script><script src="/manage.js"></script></body></html>

@@ -1,0 +1,12 @@
+{
+  "name": "foliocraft",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "engines": {"node": ">=22"},
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "test": "npm run build && node scripts/test.mjs",
+    "start": "npm run build && node scripts/preview.mjs"
+  }
+}

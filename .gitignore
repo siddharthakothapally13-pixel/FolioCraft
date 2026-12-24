@@ -1,0 +1,14 @@
+.env
+.env.*
+!.env.example
+.dev.vars*
+node_modules/
+.wrangler/
+.openai/
+.DS_Store
+worker/
+dist/
+src/qr.js
+*.zip
+*.log
+supabase/.temp/
